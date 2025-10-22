@@ -9,7 +9,6 @@ html{
 body{
     background-attachment: fixed;
     background-image: url(bg.png);
-    background-repeat: no-repeat;
     background-size: cover;
     place-items: center;
 }
@@ -626,4 +625,5 @@ place-items: center;
         flex-direction: column;
         text-align: center;
     }
+
 }
